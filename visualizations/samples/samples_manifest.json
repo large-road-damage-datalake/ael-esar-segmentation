@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_30a.jpg",
+      "source": "ESAR_30a.jpg",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_21a.jpg",
+      "source": "ESAR_21a.jpg",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_28a.jpg",
+      "source": "ESAR_28a.jpg",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_27a.jpg",
+      "source": "ESAR_27a.jpg",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_23a.jpg",
+      "source": "ESAR_23a.jpg",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_25a.jpg",
+      "source": "ESAR_25a.jpg",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_20a.jpg",
+      "source": "ESAR_20a.jpg",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_29a.jpg",
+      "source": "ESAR_29a.jpg",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_33a.jpg",
+      "source": "ESAR_33a.jpg",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/AEL/ESAR/images\\ESAR_22a.jpg",
+      "source": "ESAR_22a.jpg",
       "classes": [
         "crack"
       ],
